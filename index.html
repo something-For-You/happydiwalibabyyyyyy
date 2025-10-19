@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Happy Diwali Baby ✨</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background canvas for fireworks & subtle stars -->
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+  <div class="site">
+    <!-- HERO / Top -->
+    <header class="hero">
+      <div class="hero-card">
+        <h1 class="title">Happy Diwali, <span class="accent">My Love</span> ✨</h1>
+        <p class="subtitle">Hello my love ♡ How are you bachcha, I hope you are doing well my love ♡ I know my baby that you are away from home and I am also not with you, i really wish i could be with you bachcha and we could've celebrated diwali together 🪔🎆 I know you're in Hyderabad my love this diwali but that won't stop me from celebrating diwali with you baby ♡ Here's a little surprise I planned for you baby we'll celebrate it together my love ♡</p>
+
+        <div class="characters-row" role="group" aria-label="couple sparkler scene">
+          <!-- Left Character: Woman -->
+          <div class="character woman" aria-hidden="true">
+            <!-- inline SVG cartoon (shoulder-length hair) -->
+            <svg viewBox="0 0 160 200" class="svg-person" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="skinW" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0" stop-color="#f7d8c4"/>
+                  <stop offset="1" stop-color="#f0c6ad"/>
+                </linearGradient>
+                <linearGradient id="hairW" x1="0" x2="1">
+                  <stop offset="0" stop-color="#3a2a1f"/>
+                  <stop offset="1" stop-color="#5b3f2b"/>
+                </linearGradient>
+              </defs>
+              <path d="M20,60 C20,10 140,6 140,60 C140,120 120,140 80,140 C40,140 20,120 20,60Z" fill="url(#hairW)"/>
+              <ellipse cx="80" cy="85" rx="36" ry="42" fill="url(#skinW)"/>
+              <ellipse cx="68" cy="82" rx="4" ry="3" fill="#2b1f16"/>
+              <ellipse cx="92" cy="82" rx="4" ry="3" fill="#2b1f16"/>
+              <path d="M66,100 Q80,112 94,100" stroke="#8b4a2b" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <rect x="48" y="120" rx="10" ry="10" width="64" height="52" fill="#ffebc9"/>
+              <path id="woman-stick" d="M102,138 L140,120" stroke="#ffd480" stroke-width="8" stroke-linecap="round"/>
+              <g id="woman-sparkler" transform="translate(142,118) scale(.9)"></g>
+            </svg>
+          </div>
+
+          <!-- central action -->
+          <div class="action-area">
+            <button id="lightBtn" class="btn primary large" aria-pressed="false">Light It Up 🔥</button>
+            <div id="lightText" class="light-text">Baby phuljadi jala love ♡</div>
+          </div>
+
+          <!-- Right Character: Man -->
+          <div class="character man" aria-hidden="true">
+            <svg viewBox="0 0 160 200" class="svg-person" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="skinM" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0" stop-color="#f6d6b8"/>
+                  <stop offset="1" stop-color="#e7b88f"/>
+                </linearGradient>
+                <linearGradient id="hairM" x1="0" x2="1">
+                  <stop offset="0" stop-color="#2b2b2b"/>
+                  <stop offset="1" stop-color="#3f3f3f"/>
+                </linearGradient>
+              </defs>
+              <path d="M20,60 C20,20 140,18 140,60 C140,110 120,130 80,130 C40,130 20,110 20,60Z" fill="url(#hairM)"/>
+              <ellipse cx="80" cy="85" rx="36" ry="42" fill="url(#skinM)"/>
+              <ellipse cx="68" cy="82" rx="4" ry="3" fill="#111"/>
+              <ellipse cx="92" cy="82" rx="4" ry="3" fill="#111"/>
+              <path d="M55,105 Q80,128 105,105 Q95,140 65,140 Q55,120 55,105Z" fill="#3a2a24" opacity="0.95"/>
+              <path d="M66,100 Q80,112 94,100" stroke="#5a3724" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              <rect x="48" y="120" rx="10" ry="10" width="64" height="52" fill="#cfe8ff"/>
+              <path id="man-stick" d="M58,138 L20,120" stroke="#ffd480" stroke-width="8" stroke-linecap="round"/>
+              <g id="man-sparkler" transform="translate(18,118) scale(.9)"></g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Lantern wishes -->
+    <section class="section lanterns">
+      <div class="container">
+        <h2>Lantern Wishes 🏮</h2>
+        <p class="muted">Tap a lantern to reveal a little surprise — each carries a sweet wish (with emoji). ✨</p>
+        <div id="lanternArea" class="lantern-area" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Memories (6 images with captions) -->
+    <section class="section memories">
+      <div class="container">
+        <h2>Our Memories 📸</h2>
+        <p class="muted">Here's a sneek peak into our memories my love hehe ♥ Imagine each moment we spent together when you see the pictures my love ♥</p>
+
+        <div class="gallery-grid">
+          <!-- Repeat and replace images/photoX.jpg with your photos -->
+          <figure class="mem">
+            <img src="img2.jpg" alt="memory 1" loading="lazy" />
+            <figcaption>Yaad a kitna maza aaya tha baby, you wearing that dress and the baddie bag with that pretty smile and face ohmygawddddd slayyy queeenn 💕pta h those two days were one of my best ones ♥</figcaption>
+          </figure>
+
+          <figure class="mem">
+            <img src="img3.jpg" alt="memory 2" loading="lazy" />
+            <figcaption>You deserve to get treated you always deserved my love ♥ Don't put yourself down in anything my love thik h ♥ you are truly pretty and all the dreams you have, you'll acheive each and every one of them and mein huna we'll make it happen together ♥</figcaption>
+          </figure>
+
+          <figure class="mem">
+            <img src="img4.jpg" alt="memory 3" loading="lazy" />
+            <figcaption>I still remember while I was arranging the gifts while you were on the flight thinking you'll love it when you come back and baby tu sab deserve krti h ♥</figcaption>
+          </figure>
+
+          <figure class="mem">
+            <img src="img5.jpg" alt="memory 4" loading="lazy" />
+            <figcaption>Yaad h love movie dekhne gye the and kitne maze kiye the humne loveeeee ✨ the movie was so good and you by my side is the only thing that i want ♥ you are so beautifull charming cutiee baddieee my slayyyqueennn ♥</figcaption>
+          </figure>
+
+          <figure class="mem">
+            <img src="img6.jpg" alt="memory 5" loading="lazy" />
+            <figcaption>Those eyes don't deserve to cry bachcha ♥ Always remember things may get tough sometimes my love but we'll figure it out just like we always do hai ki nhi ♥ I'm always with you baby and Naina will have your eyes, I want her to have the eyes which I've fallen in love with ♥</figcaption>
+          </figure>
+
+          <figure class="mem">
+            <img src="img1.jpg" alt="memory 6" loading="lazy" />
+            <figcaption>Always hold my hand baby ♥ you are my everything baby I'm nothing without you love seeing you sad makes me feel worst I wish i could be there with you and bahut maze krte soon we will ♥ Always do things for me baby ♥ always surprise me with random blinkits ♥ always surprise me with gifts ♥ always make crochets for me ♥ always send me cute messages i love it ♥ always send me long paragraphs i love it and i wait each day thinking aaj likhna hehe ♥ always write for me you may not realise baby but i really love it when you write for me its my most favourite and I'll wait for you write me a letter ♥ I love you myyy babyyyyy ♥ </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fireworks & Fun: clicking a cracker button triggers fireworks on canvas -->
+    <section class="section fireworks">
+      <div class="container center">
+        <h2>Fireworks & Fun 🎇</h2>
+        <p class="muted">Click a button to burst colorful fireworks across the sky.</p>
+        <div class="firework-buttons">
+          <button class="fw-btn" data-hue="30">Warm Gold</button>
+          <button class="fw-btn" data-hue="200">Cool Blue</button>
+          <button class="fw-btn" data-hue="320">Pink Joy</button>
+        </div>
+        <div id="fwToast" class="fw-toast" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Final note -->
+    <section class="section note">
+      <div class="container narrow">
+        <div class="note-card">
+          <h2>Happy Diwali My Love✨</h2>
+          <div id="typedNote" class="typed-note" aria-live="polite"></div>
+          <p class="signature">— Rishu ♥</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Made with all my love for you ♥</small>
+    </footer>
+  </div>
+
+  <!-- background audio (replace file with your own) -->
+  <audio id="bgMusic" loop src="music/diwali-instrumental.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
